@@ -1,7 +1,7 @@
 """Strict Pydantic v2 schemas for PRISMA-auditable systematic review extraction."""
 
 from typing import Literal, Optional
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, model_validator
 
 DevTier = Literal[
     "Early Child (<=10M)",
@@ -9,6 +9,21 @@ DevTier = Literal[
     "Adolescent (51-100M)",
     "Superhuman (>1B)",
 ]
+
+
+def derive_dev_tier(token_budget_M: Optional[float], fallback: DevTier) -> DevTier:
+    """Deterministically map numeric token_budget_M to DevTier to avoid LLM binning errors."""
+    if token_budget_M is None:
+        return fallback
+    if token_budget_M <= 10.0:
+        return "Early Child (<=10M)"
+    if token_budget_M <= 50.0:
+        return "Preschool (11-50M)"
+    if token_budget_M <= 100.0:
+        return "Adolescent (51-100M)"
+    if token_budget_M >= 1000.0:
+        return "Superhuman (>1B)"
+    return fallback
 
 PosStance = Literal["Supports PoS", "Challenges PoS", "Mixed / Nuanced"]
 
@@ -77,9 +92,15 @@ class GroupAObservation(BaseModel):
         "Global Clausal",
     ]
     log_base: Literal["bits (log2)", "nats (ln)", "NR"]
-    uge_coef: Optional[float] = Field(None, description="Unlicensed Gap Effect [+gap] filler effect. Null if NR.")
+    uge_coef: Optional[float] = Field(
+        None,
+        description="Unlicensed Gap Effect ([+gap] or [gap+] filler effect). Match label, not column order. Null if NR.",
+    )
     uge_pass: Literal["Yes", "No", "NR"]
-    fge_coef: Optional[float] = Field(None, description="Filled Gap Effect [-gap] filler effect. Null if NR.")
+    fge_coef: Optional[float] = Field(
+        None,
+        description="Filled Gap Effect ([-gap] or [gap-] filler effect). Match label, not column order. Null if NR.",
+    )
     fge_pass: Literal["Yes", "No", "NR"]
     bijectivity_pass: Literal["Yes", "No", "Partial", "NR"]
     interaction_score: Optional[float] = Field(
@@ -96,6 +117,11 @@ class GroupAObservation(BaseModel):
     p_value: str = Field(description="Exact p-value or threshold (e.g., '<.001', '0.052', 'n.s.', 'NR').")
     source_location: str = Field(description="Exact table, figure, or section reference.")
     evidence_quote: str = Field(description="Short verbatim quote or exact table cell values justifying this row.")
+
+    @model_validator(mode="after")
+    def _enforce_dev_tier(self) -> "GroupAObservation":
+        self.dev_tier = derive_dev_tier(self.token_budget_M, self.dev_tier)
+        return self
 
 
 class GroupBObservation(BaseModel):
@@ -141,6 +167,11 @@ class GroupBObservation(BaseModel):
     p_value: str = Field(description="Exact p-value or threshold (e.g., '<.001', 'n.s.', 'NR').")
     source_location: str = Field(description="Exact table, figure, or section reference.")
     evidence_quote: str = Field(description="Short verbatim quote or exact table cell values justifying this row.")
+
+    @model_validator(mode="after")
+    def _enforce_dev_tier(self) -> "GroupBObservation":
+        self.dev_tier = derive_dev_tier(self.token_budget_M, self.dev_tier)
+        return self
 
 
 class GroupAExtraction(BaseModel):

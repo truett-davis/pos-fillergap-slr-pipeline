@@ -9,7 +9,7 @@ studies:
     venue_type: "Conference"
     citation_apa: "Chang, C.-Y., Huang, X., Nasir, H., Storks, S., Akingbade, O., & Dai, H. (2025). Mind the gap: How BabyLMs learn filler-gap dependencies. Proceedings of EMNLP 2025, 15049-15065."
     code_data_url: "https://github.com/um-cap-lab/EMNLP-2025-submission"
-    target_locations: "Table 2 (grammaticality), Table 3 App. C (flip test betas), Figs. 1-2 (wh-licensing)"
+    target_locations: "PRIMARY: Table 3 in Appendix C (final page, Flip test results for all 5 models: extract separate Local & Global rows for non-island wh-object [gap-]->fge_coef, [gap+]->uge_coef AND separate Local & Global rows for each islandhood test with island_suppression). Do NOT stop at Table 2 (grammaticality division test)."
 
   - study_id: Howitt2024
     synthesis_group: "Group A"

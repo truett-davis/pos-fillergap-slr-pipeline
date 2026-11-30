@@ -5,12 +5,15 @@ Usage:
 """
 
 import json
+import re
 from pathlib import Path
 
 import pandas as pd
 import yaml
 from openpyxl import load_workbook
 from openpyxl.styles import Alignment, Font, PatternFill
+
+from schemas import derive_dev_tier
 
 ROOT = Path(__file__).resolve().parent.parent
 MANIFEST_PATH = ROOT / "config" / "studies.yaml"
@@ -22,6 +25,42 @@ AUDIT_COLUMNS = {
     "coder2_correction": "",
     "coder2_notes": "",
 }
+
+_GAP_MINUS_RE = re.compile(r"\[(?:gap-|-gap)\][^0-9-]*(-?\d+(?:\.\d+)?)", re.IGNORECASE)
+_GAP_PLUS_RE = re.compile(r"\[(?:gap\+|\+gap)\][^0-9-]*(-?\d+(?:\.\d+)?)", re.IGNORECASE)
+
+
+def audit_group_a_rows(rows: list[dict]) -> list[str]:
+    """Run automated sanity checks on Group A rows and return warning strings."""
+    warnings: list[str] = []
+    for row in rows:
+        obs_id = row.get("obs_id", "?")
+        quote = str(row.get("evidence_quote") or "")
+        uge = row.get("uge_coef")
+        fge = row.get("fge_coef")
+
+        m_minus = _GAP_MINUS_RE.search(quote)
+        m_plus = _GAP_PLUS_RE.search(quote)
+        if m_minus and uge is not None:
+            val_minus = float(m_minus.group(1))
+            if abs(float(uge) - val_minus) < 1e-6 and (fge is None or abs(float(fge) - val_minus) > 1e-6):
+                warnings.append(
+                    f"[WARN] {obs_id} ({row.get('model_name')}): [gap-]={val_minus} appears in uge_coef instead of fge_coef"
+                )
+        if m_plus and fge is not None:
+            val_plus = float(m_plus.group(1))
+            if abs(float(fge) - val_plus) < 1e-6 and (uge is None or abs(float(uge) - val_plus) > 1e-6):
+                warnings.append(
+                    f"[WARN] {obs_id} ({row.get('model_name')}): [gap+]={val_plus} appears in fge_coef instead of uge_coef"
+                )
+
+        island_type = row.get("island_type", "None (Simple)")
+        island_supp = row.get("island_suppression", "N/A")
+        if island_type != "None (Simple)" and island_supp == "N/A":
+            warnings.append(
+                f"[WARN] {obs_id} ({row.get('model_name')}): island row ({island_type}) has island_suppression='N/A'"
+            )
+    return warnings
 
 
 def style_workbook(xlsx_path: Path) -> None:
@@ -82,8 +121,20 @@ def main() -> None:
 
         target_list = group_a_rows if group == "Group A" else group_b_rows
         for idx, obs in enumerate(payload["observations"], start=1):
-            row = {"obs_id": f"{sid}_{idx:03d}", "study_id": sid, **obs, **AUDIT_COLUMNS}
+            normalized_obs = dict(obs)
+            if "token_budget_M" in normalized_obs and "dev_tier" in normalized_obs:
+                normalized_obs["dev_tier"] = derive_dev_tier(
+                    normalized_obs["token_budget_M"], normalized_obs["dev_tier"]
+                )
+            row = {"obs_id": f"{sid}_{idx:03d}", "study_id": sid, **normalized_obs, **AUDIT_COLUMNS}
             target_list.append(row)
+
+    audit_warnings = audit_group_a_rows(group_a_rows)
+    if audit_warnings:
+        for w in audit_warnings:
+            print(w)
+    else:
+        print("Audit checks passed: 0 warnings")
 
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     df_meta = pd.DataFrame(meta_rows)
