@@ -112,7 +112,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Extract structured SLR data from PDFs.")
     parser.add_argument("--all", action="store_true", help="Extract all studies in config/studies.yaml")
     parser.add_argument("--study", nargs="+", help="Specific study_id(s) to extract")
-    parser.add_argument("--model", default="gemini-2.5-pro", help="Gemini model ID (default: gemini-2.5-pro)")
+    parser.add_argument("--model", default="gemini-4-hydrogen", help="Gemini model ID (default: gemini-4-hydrogen)")
     args = parser.parse_args()
 
     if not args.all and not args.study:

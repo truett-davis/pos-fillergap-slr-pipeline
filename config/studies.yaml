@@ -13,7 +13,7 @@ studies:
 
   - study_id: Howitt2024
     synthesis_group: "Group A"
-    pdf_filename: "Generalizations across filler-gap dependencies in neural language models..pdf"
+    pdf_filename: "Generalizations across filler-gap dependencies in neural language models.pdf"
     venue_type: "Conference"
     citation_apa: "Howitt, K., Nair, S., Dods, A., & Hopkins, R. M. (2024). Generalizations across filler-gap dependencies in neural language models. Proceedings of CoNLL 2024, 269-279."
     code_data_url: "https://github.com/umd-psycholing/lm-syntactic-generalization"
@@ -46,7 +46,7 @@ studies:
 
   - study_id: Noh2026
     synthesis_group: "Group B"
-    pdf_filename: "2026.findings-acl.552v2.pdf"
+    pdf_filename: "Do BabyLMs Wanna Learn Wanna Contraction? On the Learnability without Language-Specific Bias.pdf"
     venue_type: "Conference"
     citation_apa: "Noh, K., & Song, S. (2026). Do BabyLMs wanna learn wanna contraction? On the learnability without language-specific bias. Findings of ACL 2026, 11361-11372."
     code_data_url: "https://github.com/San0727/wanna-babylm"
@@ -54,7 +54,7 @@ studies:
 
   - study_id: Madhyastha2026
     synthesis_group: "Group B"
-    pdf_filename: "2026.findings-acl.2133.pdf"
+    pdf_filename: "Working Memory Constraints Scaffold Learning in Transformers under Data Scarcity.pdf"
     venue_type: "Conference"
     citation_apa: "Madhyastha, P., & Adamcová, D. (2026). Working memory constraints scaffold learning in transformers under data scarcity. Findings of ACL 2026, 43022-43038."
     code_data_url: ""
@@ -62,23 +62,15 @@ studies:
 
   - study_id: Mita2026
     synthesis_group: "Group B"
-    pdf_filename: "2026.babylm-main.15.pdf"
+    pdf_filename: "Linguistically Inspired Multilingual Pre-Pretraining.pdf"
     venue_type: "Workshop"
     citation_apa: "Mita, M., Müller-Eberstein, M., Yamaguchi, M., & Oseki, Y. (2026). Linguistically inspired multilingual pre-pretraining. Proceedings of the Second BabyLM Workshop, 187-198."
     code_data_url: ""
     target_locations: "Table 6 (English wh_obj_gap, adjunct_island, wh_island, wh_vs_that)"
 
-  - study_id: Zhou2026
-    synthesis_group: "Group B"
-    pdf_filename: "Zhou2026.pdf"
-    venue_type: "Conference"
-    citation_apa: "Zhou et al. (2026). What exactly do children receive in language acquisition? A case study on CHILDES with automated detection of filler-gap dependencies."
-    code_data_url: "https://github.com/herbert-zhou/filler_gap_detector_childes"
-    target_locations: "Section 6, Figs. 9 & 12 (plot-only; verify exact CSVs in repo)"
-
   - study_id: Thamma2026
     synthesis_group: "Group B (Secondary)"
-    pdf_filename: "2026.tacl-1.39.pdf"
+    pdf_filename: "Human-like Fleeting Memory Improves Language Learning but Impairs Reading Time Prediction in Transformer Language Models.pdf"
     venue_type: "Journal"
     citation_apa: "Thamma, A., & Heilbron, M. (2026). Human-like fleeting memory improves language learning but impairs reading time prediction in transformer language models. TACL, 14, 877-892."
     code_data_url: ""
@@ -86,7 +78,7 @@ studies:
 
   - study_id: Padovani2025
     synthesis_group: "Group B (Optional)"
-    pdf_filename: "2025.emnlp-main.999.pdf"
+    pdf_filename: "Child-Directed Language Does Not Consistently Boost Syntax Learning in Language Models.pdf"
     venue_type: "Conference"
     citation_apa: "Padovani, F., Jumelet, J., Matusevych, Y., & Bisazza, A. (2025). Child-directed language does not consistently boost syntax learning in language models. Proceedings of EMNLP 2025, 19735-19756."
     code_data_url: "https://github.com/fpadovani/childes_vs_wiki"
