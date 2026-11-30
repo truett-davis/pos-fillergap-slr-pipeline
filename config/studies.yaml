@@ -1,0 +1,93 @@
+# Declarative manifest of included primary sources for systematic review
+# Place matching PDFs in ./papers/ before running src/extract.py
+
+studies:
+  # --- GROUP A: 2x2 Factorial Regional Surprisal ---
+  - study_id: Chang2025
+    synthesis_group: "Group A"
+    pdf_filename: "Mind the Gap - How BabyLMs Learn Filler-Gap Dependencies.pdf"
+    venue_type: "Conference"
+    citation_apa: "Chang, C.-Y., Huang, X., Nasir, H., Storks, S., Akingbade, O., & Dai, H. (2025). Mind the gap: How BabyLMs learn filler-gap dependencies. Proceedings of EMNLP 2025, 15049-15065."
+    code_data_url: "https://github.com/um-cap-lab/EMNLP-2025-submission"
+    target_locations: "Table 2 (grammaticality), Table 3 App. C (flip test betas), Figs. 1-2 (wh-licensing)"
+
+  - study_id: Howitt2024
+    synthesis_group: "Group A"
+    pdf_filename: "Generalizations across filler-gap dependencies in neural language models..pdf"
+    venue_type: "Conference"
+    citation_apa: "Howitt, K., Nair, S., Dods, A., & Hopkins, R. M. (2024). Generalizations across filler-gap dependencies in neural language models. Proceedings of CoNLL 2024, 269-279."
+    code_data_url: "https://github.com/umd-psycholing/lm-syntactic-generalization"
+    target_locations: "Section 4.3-4.4, Figs. 1-3, Appendix B (verify regression tables in repo)"
+
+  - study_id: Lan2024
+    synthesis_group: "Group A"
+    pdf_filename: "Large language models and the argument from the poverty of the stimulus.pdf"
+    venue_type: "Journal"
+    citation_apa: "Lan, N., Chemla, E., & Katzir, R. (2026). Large language models and the argument from the poverty of the stimulus. Linguistic Inquiry, 57(2), 315-342."
+    code_data_url: "https://github.com/0xnurl/llm-poverty-of-stimulus"
+    target_locations: "Table 1 (training scales), Figs. 5, 6, 7 (Delta_+filler and DiD accuracies)"
+
+  # --- GROUP B: Binary Minimal-Pair Benchmarks ---
+  - study_id: Yang2026
+    synthesis_group: "Group B"
+    pdf_filename: "A Unified Assessment of the Poverty of the Stimulus Argument for Neural Language Models.pdf"
+    venue_type: "Preprint"
+    citation_apa: "Yang, X., Bisazza, A., Schneider, N., & Wilcox, E. G. (2026). A unified assessment of the poverty of the stimulus argument for neural language models. arXiv:2602.09992v2."
+    code_data_url: "https://github.com/xiulinyang/posh-bench"
+    target_locations: "Table 3 (category-level), Tables 10-12 (fine-grained islands & wanna)"
+
+  - study_id: Cacioli2026
+    synthesis_group: "Group B"
+    pdf_filename: "Do Structural Priors Help Neural Language Models Learn Grammar? Evidence from Child-Scale Data.pdf"
+    venue_type: "Workshop"
+    citation_apa: "Cacioli, J.-P. (2026). Do structural priors help neural language models learn grammar? Evidence from child-scale data. Proceedings of CDL 2026, 15-26."
+    code_data_url: "https://github.com/synthiumjp/neurosym-grammar"
+    target_locations: "Table 1 (focal means), Fig. 5 App. A (heatmap Filler-gap & Island Effects), Table 2"
+
+  - study_id: Noh2026
+    synthesis_group: "Group B"
+    pdf_filename: "2026.findings-acl.552v2.pdf"
+    venue_type: "Conference"
+    citation_apa: "Noh, K., & Song, S. (2026). Do BabyLMs wanna learn wanna contraction? On the learnability without language-specific bias. Findings of ACL 2026, 11361-11372."
+    code_data_url: "https://github.com/San0727/wanna-babylm"
+    target_locations: "Section 4.1 (baselines), Table 6 (significant BabyLM t-stats; note 0/10 decoders significant)"
+
+  - study_id: Madhyastha2026
+    synthesis_group: "Group B"
+    pdf_filename: "2026.findings-acl.2133.pdf"
+    venue_type: "Conference"
+    citation_apa: "Madhyastha, P., & Adamcová, D. (2026). Working memory constraints scaffold learning in transformers under data scarcity. Findings of ACL 2026, 43022-43038."
+    code_data_url: ""
+    target_locations: "Fig. 2 (BLiMP heatmap: FILLER GAP & ISLAND across 10M/100M), Fig. 6 App. C"
+
+  - study_id: Mita2026
+    synthesis_group: "Group B"
+    pdf_filename: "2026.babylm-main.15.pdf"
+    venue_type: "Workshop"
+    citation_apa: "Mita, M., Müller-Eberstein, M., Yamaguchi, M., & Oseki, Y. (2026). Linguistically inspired multilingual pre-pretraining. Proceedings of the Second BabyLM Workshop, 187-198."
+    code_data_url: ""
+    target_locations: "Table 6 (English wh_obj_gap, adjunct_island, wh_island, wh_vs_that)"
+
+  - study_id: Zhou2026
+    synthesis_group: "Group B"
+    pdf_filename: "Zhou2026.pdf"
+    venue_type: "Conference"
+    citation_apa: "Zhou et al. (2026). What exactly do children receive in language acquisition? A case study on CHILDES with automated detection of filler-gap dependencies."
+    code_data_url: "https://github.com/herbert-zhou/filler_gap_detector_childes"
+    target_locations: "Section 6, Figs. 9 & 12 (plot-only; verify exact CSVs in repo)"
+
+  - study_id: Thamma2026
+    synthesis_group: "Group B (Secondary)"
+    pdf_filename: "2026.tacl-1.39.pdf"
+    venue_type: "Journal"
+    citation_apa: "Thamma, A., & Heilbron, M. (2026). Human-like fleeting memory improves language learning but impairs reading time prediction in transformer language models. TACL, 14, 877-892."
+    code_data_url: ""
+    target_locations: "Appendix Figs. 9-10 (BLiMP Filler Gap & Island Effects; plot-only)"
+
+  - study_id: Padovani2025
+    synthesis_group: "Group B (Optional)"
+    pdf_filename: "2025.emnlp-main.999.pdf"
+    venue_type: "Conference"
+    citation_apa: "Padovani, F., Jumelet, J., Matusevych, Y., & Bisazza, A. (2025). Child-directed language does not consistently boost syntax learning in language models. Proceedings of EMNLP 2025, 19735-19756."
+    code_data_url: "https://github.com/fpadovani/childes_vs_wiki"
+    target_locations: "Appendix C Tables 8-9 (Zorro filler_gap_wh_q_object/subject, adjunct_island, coord_constraint)"

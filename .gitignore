@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Secrets
+.env
+
+# Copyrighted PDFs (tracked via SHA-256 hash in data/manifests/extraction_log.jsonl)
+papers/*.pdf
+
+# OS / Editor
+.DS_Store
+.vscode/
+.cursor/
