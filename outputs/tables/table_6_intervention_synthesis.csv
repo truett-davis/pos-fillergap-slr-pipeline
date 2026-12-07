@@ -1,0 +1,30 @@
+synthesis_group,intervention_type,studies,n_rows,phenomenon,mean_delta_pp,min_delta_pp,max_delta_pp,qualitative_or_island_summary
+Group A,Corpus Filtering,Chang2025,18,All Group A,,,,"Full=0, Partial=0, Failed=8"
+Group A,Curriculum,Chang2025,9,All Group A,,,,"Full=0, Partial=0, Failed=4"
+Group A,Data Augmentation,"Chang2025, Howitt2024, Lan2024",17,All Group A,,,,"Full=1, Partial=2, Failed=5"
+Group A,Extended Training,Chang2025,10,All Group A,,,,"Full=0, Partial=1, Failed=5"
+Group A,Phoneme Input,Chang2025,9,All Group A,,,,"Full=0, Partial=2, Failed=2"
+Group B,Corpus Filtering,Yang2026,9,Island Constraints,-1.72,-10.6,4.4,Median -1.90 pp (n=9)
+Group B,Corpus Filtering,Yang2026,9,Wanna-Contraction,12.27,-9.0,68.8,Median +9.70 pp (n=9)
+Group B,Dyck Pre-Pretraining,Mita2026,3,Island Constraints,0.7,-0.3,2.6,Median -0.20 pp (n=3)
+Group B,Dyck Pre-Pretraining,Mita2026,2,Simple Filler-Gap,5.8,4.9,6.7,Median +5.80 pp (n=2)
+Group B,PCFG Prior,Cacioli2026,4,Island Constraints,-8.75,-15.0,-3.0,Median -8.50 pp (n=4)
+Group B,PCFG Prior,Cacioli2026,4,Simple Filler-Gap,5.32,-0.2,11.7,Median +4.90 pp (n=4)
+Group B,Random Grammar Control,Cacioli2026,4,Island Constraints,-10.0,-17.0,-3.0,Median -10.00 pp (n=4)
+Group B,Random Grammar Control,Cacioli2026,4,Simple Filler-Gap,-2.85,-9.9,2.9,Median -2.20 pp (n=4)
+Group B,UG Pre-Pretraining,Mita2026,6,Island Constraints,-0.75,-10.3,5.7,Median -0.60 pp (n=6)
+Group B,UG Pre-Pretraining,Mita2026,4,Simple Filler-Gap,4.2,1.3,7.5,Median +4.00 pp (n=4)
+Group B,WM Attention,Madhyastha2026,18,Island Constraints,1.26,-3.7,7.7,Median +1.75 pp (n=18)
+Group B,WM Attention,Madhyastha2026,18,Simple Filler-Gap,0.57,-3.9,2.8,Median +1.05 pp (n=18)
+Group B (Plot-Only),Corpus Filtering,Yang2026,1,Island Constraints,,,,Plot-only (0/1 marked sig. > baseline)
+Group B (Plot-Only),Corpus Filtering,Yang2026,1,Wanna-Contraction,,,,Plot-only (0/1 marked sig. > baseline)
+Group B (Plot-Only),Dyck + WM Attention,Yang2026,1,Island Constraints,,,,Plot-only (0/1 marked sig. > baseline)
+Group B (Plot-Only),Dyck + WM Attention,Yang2026,1,Wanna-Contraction,,,,Plot-only (0/1 marked sig. > baseline)
+Group B (Plot-Only),Dyck Pre-Pretraining,Yang2026,1,Island Constraints,,,,Plot-only (0/1 marked sig. > baseline)
+Group B (Plot-Only),Dyck Pre-Pretraining,Yang2026,1,Wanna-Contraction,,,,Plot-only (0/1 marked sig. > baseline)
+Group B (Plot-Only),Fleeting Memory,Thamma2026,2,Island Constraints,,,,Plot-only (1/2 marked sig. > baseline)
+Group B (Plot-Only),Fleeting Memory,Thamma2026,2,Simple Filler-Gap,,,,Plot-only (2/2 marked sig. > baseline)
+Group B (Plot-Only),Tree-Planted Transformer,Yang2026,1,Island Constraints,,,,Plot-only (0/1 marked sig. > baseline)
+Group B (Plot-Only),Tree-Planted Transformer,Yang2026,1,Wanna-Contraction,,,,Plot-only (0/1 marked sig. > baseline)
+Group B (Plot-Only),WM Attention,Yang2026,1,Island Constraints,,,,Plot-only (0/1 marked sig. > baseline)
+Group B (Plot-Only),WM Attention,Yang2026,1,Wanna-Contraction,,,,Plot-only (0/1 marked sig. > baseline)

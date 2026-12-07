@@ -1,0 +1,17 @@
+obs_id,model_name,architecture,training_corpus,token_budget_M,dev_tier,intervention_type,construction_family,island_type,did_accuracy_pct
+Lan2024_016,Wikipedia Transformer + ATB,Transformer (Custom),English Wikipedia + 200 ATB sentences,90.0,Adolescent (51-100M),Data Augmentation,ATB,Coordinate Structure,97.2
+Lan2024_008,CHILDES LSTM,LSTM,CHILDES,8.6,Early Child (<=10M),None/Baseline,ATB,Coordinate Structure,20.9
+Lan2024_009,CHILDES Transformer,Transformer (Custom),CHILDES,8.6,Early Child (<=10M),None/Baseline,ATB,Coordinate Structure,68.9
+Lan2024_010,Wikipedia LSTM,LSTM,English Wikipedia,90.0,Adolescent (51-100M),None/Baseline,ATB,Coordinate Structure,46.8
+Lan2024_011,Wikipedia Transformer,Transformer (Custom),English Wikipedia,90.0,Adolescent (51-100M),None/Baseline,ATB,Coordinate Structure,56.7
+Lan2024_012,GPT-2,GPT-2,GPT-2 training set,8000.0,Superhuman (>1B),None/Baseline,ATB,Coordinate Structure,77.5
+Lan2024_014,GPT-3,Other,GPT-3 training set,114000.0,Superhuman (>1B),None/Baseline,ATB,Coordinate Structure,94.1
+Lan2024_013,GPT-j,Other,GPT-j training set,402000.0,Superhuman (>1B),None/Baseline,ATB,Coordinate Structure,87.4
+Lan2024_015,Wikipedia Transformer + PG,Transformer (Custom),English Wikipedia + 200 PG sentences,90.0,Adolescent (51-100M),Data Augmentation,Parasitic Gap,Subject Island,65.5
+Lan2024_001,CHILDES LSTM,LSTM,CHILDES,8.6,Early Child (<=10M),None/Baseline,Parasitic Gap,Subject Island,49.2
+Lan2024_002,CHILDES Transformer,Transformer (Custom),CHILDES,8.6,Early Child (<=10M),None/Baseline,Parasitic Gap,Subject Island,30.6
+Lan2024_003,Wikipedia LSTM,LSTM,English Wikipedia,90.0,Adolescent (51-100M),None/Baseline,Parasitic Gap,Subject Island,26.2
+Lan2024_004,Wikipedia Transformer,Transformer (Custom),English Wikipedia,90.0,Adolescent (51-100M),None/Baseline,Parasitic Gap,Subject Island,14.4
+Lan2024_005,GPT-2,GPT-2,GPT-2 training set,8000.0,Superhuman (>1B),None/Baseline,Parasitic Gap,Subject Island,68.8
+Lan2024_007,GPT-3,Other,GPT-3 training set,114000.0,Superhuman (>1B),None/Baseline,Parasitic Gap,Subject Island,94.0
+Lan2024_006,GPT-j,Other,GPT-j training set,402000.0,Superhuman (>1B),None/Baseline,Parasitic Gap,Subject Island,95.8

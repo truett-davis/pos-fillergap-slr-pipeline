@@ -1,0 +1,25 @@
+study_id,subset,objective,metric,n_obs,n_sig_or_above,rate_or_mean
+Noh2026,BabyLM Strict (100M) | High-Freq,CLM (Autoregressive),Sig. Wanna t-stat (%),4,0.0,0.0
+Noh2026,BabyLM Strict (100M) | Low-Freq,CLM (Autoregressive),Sig. Wanna t-stat (%),4,0.0,0.0
+Noh2026,BabyLM Strict (100M) | High-Freq,Hybrid,Sig. Wanna t-stat (%),1,0.0,0.0
+Noh2026,BabyLM Strict (100M) | Low-Freq,Hybrid,Sig. Wanna t-stat (%),1,0.0,0.0
+Noh2026,BabyLM Strict (100M) | High-Freq,MLM (Masked),Sig. Wanna t-stat (%),7,5.0,71.4
+Noh2026,BabyLM Strict (100M) | Low-Freq,MLM (Masked),Sig. Wanna t-stat (%),7,3.0,42.9
+Noh2026,BabyLM Strict-Small (10M) | High-Freq,CLM (Autoregressive),Sig. Wanna t-stat (%),3,0.0,0.0
+Noh2026,BabyLM Strict-Small (10M) | Low-Freq,CLM (Autoregressive),Sig. Wanna t-stat (%),3,0.0,0.0
+Noh2026,BabyLM Strict-Small (10M) | High-Freq,Hybrid,Sig. Wanna t-stat (%),1,0.0,0.0
+Noh2026,BabyLM Strict-Small (10M) | Low-Freq,Hybrid,Sig. Wanna t-stat (%),1,0.0,0.0
+Noh2026,BabyLM Strict-Small (10M) | High-Freq,MLM (Masked),Sig. Wanna t-stat (%),8,3.0,37.5
+Noh2026,BabyLM Strict-Small (10M) | Low-Freq,MLM (Masked),Sig. Wanna t-stat (%),8,1.0,12.5
+Noh2026,Pretrained Baseline (>1B) | High-Freq,CLM (Autoregressive),Sig. Wanna t-stat (%),2,1.0,50.0
+Noh2026,Pretrained Baseline (>1B) | Low-Freq,CLM (Autoregressive),Sig. Wanna t-stat (%),2,1.0,50.0
+Noh2026,Pretrained Baseline (>1B) | High-Freq,MLM (Masked),Sig. Wanna t-stat (%),2,2.0,100.0
+Noh2026,Pretrained Baseline (>1B) | Low-Freq,MLM (Masked),Sig. Wanna t-stat (%),2,2.0,100.0
+Padovani2025,CHILDES (English) | Island Constraints,CLM (Autoregressive),Mean Zorro Acc (%),2,,71.5
+Padovani2025,CHILDES (English) | Simple Filler-Gap,CLM (Autoregressive),Mean Zorro Acc (%),2,,87.5
+Padovani2025,CHILDES (English) | Island Constraints,MLM (Masked),Mean Zorro Acc (%),2,,59.2
+Padovani2025,CHILDES (English) | Simple Filler-Gap,MLM (Masked),Mean Zorro Acc (%),2,,84.0
+Padovani2025,Wikipedia (English) | Island Constraints,CLM (Autoregressive),Mean Zorro Acc (%),2,,59.6
+Padovani2025,Wikipedia (English) | Simple Filler-Gap,CLM (Autoregressive),Mean Zorro Acc (%),2,,86.55
+Padovani2025,Wikipedia (English) | Island Constraints,MLM (Masked),Mean Zorro Acc (%),2,,74.15
+Padovani2025,Wikipedia (English) | Simple Filler-Gap,MLM (Masked),Mean Zorro Acc (%),2,,88.4
