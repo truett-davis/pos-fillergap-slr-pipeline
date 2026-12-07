@@ -1,0 +1,11 @@
+study_id,synthesis_group,venue_type,bounded_dev_budget,matched_baseline,multi_seed_variance,significance_tests,numeric_reporting,open_code_data,island_coverage,appraisal_notes
+Chang2025,Group A,Conference,Yes,Yes,Partial,Yes,Exact Tables/Labels,Yes,"Adjunct Island, Wh-Island",Single checkpoint/model (mixed-effects over items)
+Howitt2024,Group A,Conference,Yes,Yes,Partial,Yes,Plot-Only (App. B Omitted),Yes,Complex NP Island,Single pretrained LSTM + fine-tuned runs (mixed-effects over items)
+Lan2024,Group A,Journal,Yes,Yes,Partial,No (Acc. Only),Exact Tables/Labels,Yes,"Coordinate Structure, Subject Island",Single checkpoint per architecture (item-level DiD across 6.6k–8.1k tuples)
+Cacioli2026,Group B,Workshop,Yes,Yes,Yes,Yes (Control Comparison),Exact Tables/Heatmaps,Yes,Island (Aggregate),Yes (n=5 seeds real/base; n=15 runs / 3 permutations random; ±SD)
+Madhyastha2026,Group B,Conference,Yes,Yes,Partial,No (Descriptive Only),Exact Tables/Heatmaps,No (Not Listed),Island (Aggregate),Yes (averaged over 3 seeds; per-category SD not printed)
+Mita2026,Group B,Workshop,Yes,Yes,Partial,No (Descriptive Only),Exact Tables/Heatmaps,No (Not Listed),"Adjunct Island, Island (Aggregate), Wh-Island",Yes (3 seeds; per-subtask SD not printed)
+Noh2026,Group B,Conference,Yes,Yes,Partial,Yes,Exact Tables/Heatmaps,Yes,None (Wanna Only),Single checkpoint per BabyLM submission (paired t-test over 100 pairs)
+Yang2026,Group B,Preprint,Yes,Yes,Yes,Yes,Exact Tables (170) + Plot-Only (10),Yes,"Adjunct Island, Complex NP Island, Island (Aggregate), Wh-Island",Yes (3 seeds for Transformers/LSTMs with ±SD; single 5-gram/GPT-2)
+Padovani2025,Group B (Optional),Conference,Yes,Yes,Partial,No (Descriptive Only),Exact Tables/Heatmaps,Yes,"Adjunct Island, Coordinate Structure",Yes (averaged over 3 seeds; per-subtask SD not printed)
+Thamma2026,Group B (Secondary),Journal,Yes,Yes,Yes,Yes,Plot-Only,No (Not Listed),Island (Aggregate),Yes (10 paired seeds; within-seed bootstrap t-tests)

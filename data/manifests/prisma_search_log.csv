@@ -1,0 +1,26 @@
+search_id,date_searched,database_platform,search_field,exact_query_string,filters_applied,raw_hits,export_file,notes
+S1,2026-11-29,IEEE Xplore,Command Search (All Metadata),"(""All Metadata"":""language model*"" OR ""All Metadata"":""LM"" OR ""All Metadata"":""LMs"" OR ""All Metadata"":""LLM"" OR ""All Metadata"":""LLMs"" OR ""All Metadata"":""neural network*"" OR ""All Metadata"":""NLM"" OR ""All Metadata"":""NLMs"")
+AND
+(""All Metadata"":""developmentally realistic"" OR ""All Metadata"":""token budget*"" OR ""All Metadata"":""child-oriented input"" OR ""All Metadata"":""BabyLM"")
+AND
+(""All Metadata"":""filler-gap"" OR ""All Metadata"":""filler gap"" OR ""All Metadata"":""syntactic island*"" OR ""All Metadata"":""wh-movement"" OR ""All Metadata"":""wh movement"" OR ""All Metadata"":""island effect*"" OR ""All Metadata"":""island constraint*"" OR ""All Metadata"":""syntactic movement"")
+AND
+(""All Metadata"":""surprisal"" OR ""All Metadata"":""factorial design"" OR ""All Metadata"":""2x2"")
+AND
+(""All Metadata"":""poverty of the stimulus"" OR ""All Metadata"":""APS"" OR ""All Metadata"":""POS"")",,0,,Documented 0 hits; no records exported.
+S2,2026-11-29,IEEE Xplore,Command Search (All Metadata),"(""All Metadata"":""language model*"" OR ""All Metadata"":""LLM"" OR ""All Metadata"":""LLMs"" OR ""All Metadata"":""neural network*"")
+AND
+(""All Metadata"":""developmentally realistic"" OR ""All Metadata"":""token budget*"" OR ""All Metadata"":""child-oriented input"" OR ""All Metadata"":""BabyLM"")
+AND
+(""All Metadata"":""filler-gap"" OR ""All Metadata"":""syntactic island*"" OR ""All Metadata"":""wh-movement"" OR ""All Metadata"":""island constraint*"" OR ""All Metadata"":""syntactic movement"")
+AND
+(""All Metadata"":""poverty of the stimulus"" OR ""All Metadata"":""APS"" OR ""All Metadata"":""POS"")",,0,,Documented 0 hits; no records exported.
+S3,2026-11-29,IEEE Xplore,Command Search (All Metadata),"(""All Metadata"":""language model*"" OR ""All Metadata"":""LLM"" OR ""All Metadata"":""LLMs"" OR ""All Metadata"":""neural language model*"")
+AND
+(""All Metadata"":""BabyLM"" OR ""All Metadata"":""sample efficien*"" OR ""All Metadata"":""child-directed"" OR ""All Metadata"":""token budget*"" OR ""All Metadata"":""poverty of the stimulus"")
+AND
+(""All Metadata"":""syntax"" OR ""All Metadata"":""syntactic"" OR ""All Metadata"":""wh-movement"" OR ""All Metadata"":""filler-gap"" OR ""All Metadata"":""island*"")",,6,https://www.icloud.com/numbers/0a1MXum9e2iK2qGAFAoISCCxA,Cursory review indicates that none of the hits will be relevant to the systematic review
+S4,2026-11-29,ACL Anthology,Python Script,https://www.icloud.com/iclouddrive/078Z9tmSfVjTq9N-z8axJ9LhQ,,5,https://www.icloud.com/numbers/05dGHOLHayUjDmGQ2DoCtV51w,
+S5,2026-11-29,ACL Anthology,Python Script,https://www.icloud.com/iclouddrive/05eQNP3PUKhoIf-k_afCpcaug,,47,https://www.icloud.com/numbers/0b7IJGCJd7iL51EPvWa_hSfPw,
+S6,2026-11-30,Semantic Scholar,Generic Search Bar,"""poverty of the stimulus"" ""large language models"" ""parasitic gaps"" ""wh-phrase""",“Top Journals and Conferences”: “Linguistic Inquiry”,1,,
+S7,2026-11-30,Citation Chasing / Snowballing,Backward/Forward Reference Screening,N/A (citation chasing),,1,,Surfaced Yang et al. (2026) POSH-Bench (arXiv:2602.09992v2).
