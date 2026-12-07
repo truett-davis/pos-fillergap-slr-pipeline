@@ -1,7 +1,7 @@
 """Strict Pydantic v2 schemas for PRISMA-auditable systematic review extraction."""
 
 from typing import Literal, Optional
-from pydantic import BaseModel, Field, model_validator
+from pydantic import BaseModel, ConfigDict, Field, model_validator
 
 DevTier = Literal[
     "Early Child (<=10M)",
@@ -33,6 +33,8 @@ GroupAConstruction = Literal[
     "Wh-PP",
     "Clefting",
     "Topicalization",
+    "Topicalization (With Intro)",
+    "Topicalization (Without Intro)",
     "Tough-Movement",
     "Parasitic Gap",
     "ATB",
@@ -45,6 +47,8 @@ GroupBConstruction = Literal[
     "Relative Clause",
     "Filler-Gap (Aggregate)",
     "Wanna-Contraction",
+    "Wanna-Contraction (High-Freq)",
+    "Wanna-Contraction (Low-Freq)",
     "Island (Aggregate)",
     "Wh-vs-That",
 ]
@@ -61,6 +65,8 @@ IslandType = Literal[
 
 
 class StudyMetadataExtraction(BaseModel):
+    model_config = ConfigDict(str_strip_whitespace=True)
+
     study_id: str
     primary_models: str = Field(description="Comma-separated list of evaluated models.")
     training_corpora: str = Field(description="Comma-separated list of training corpora.")
@@ -69,6 +75,8 @@ class StudyMetadataExtraction(BaseModel):
 
 
 class GroupAObservation(BaseModel):
+    model_config = ConfigDict(str_strip_whitespace=True)
+
     model_name: str
     architecture: Literal["GPT-2", "LSTM", "Llama", "Transformer (Custom)", "Other"]
     training_corpus: str
@@ -78,6 +86,7 @@ class GroupAObservation(BaseModel):
     dev_tier: DevTier
     intervention_type: Literal[
         "None/Baseline",
+        "Corpus Filtering",
         "Curriculum",
         "Phoneme Input",
         "Data Augmentation",
@@ -125,6 +134,8 @@ class GroupAObservation(BaseModel):
 
 
 class GroupBObservation(BaseModel):
+    model_config = ConfigDict(str_strip_whitespace=True)
+
     model_name: str
     architecture: Literal[
         "GPT-2", "LSTM", "Llama", "BabyBERTa", "RoBERTa", "LTG-BERT", "N-gram", "Other"
@@ -143,9 +154,11 @@ class GroupBObservation(BaseModel):
         "WM Attention",
         "UG Pre-Pretraining",
         "Dyck Pre-Pretraining",
+        "Dyck + WM Attention",
+        "Tree-Planted Transformer",
         "Fleeting Memory",
     ]
-    benchmark_suite: Literal["POSH-Bench", "BLiMP", "Zorro", "Custom/Synthetic"]
+    benchmark_suite: Literal["POSH-Bench", "BLiMP", "BLiMP-NL", "Zorro", "Custom/Synthetic"]
     construction_family: GroupBConstruction
     island_type: IslandType
     metric_type: Literal[

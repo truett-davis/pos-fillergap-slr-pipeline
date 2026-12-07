@@ -1,0 +1,56 @@
+obs_id,column,coder1_llm,coder2_human
+Lan2024_015,model_name,Wikipedia Transformer,Wikipedia Transformer + PG
+Lan2024_016,model_name,Wikipedia Transformer,Wikipedia Transformer + ATB
+Chang2025_001,training_corpus,WebText (40GB),40GB
+Chang2025_002,training_corpus,WebText (40GB),40GB
+Chang2025_003,training_corpus,WebText (40GB),40GB
+Chang2025_004,training_corpus,WebText (40GB),40GB
+Chang2025_005,training_corpus,WebText (40GB),40GB
+Chang2025_006,training_corpus,WebText (40GB),40GB
+Chang2025_007,training_corpus,WebText (40GB),40GB
+Chang2025_008,training_corpus,WebText (40GB),40GB
+Chang2025_009,training_corpus,WebText (40GB),40GB
+Chang2025_059,intervention_type,None/Baseline,Corpus Filtering
+Chang2025_060,intervention_type,None/Baseline,Corpus Filtering
+Chang2025_061,intervention_type,None/Baseline,Corpus Filtering
+Chang2025_062,intervention_type,None/Baseline,Corpus Filtering
+Chang2025_063,intervention_type,None/Baseline,Corpus Filtering
+Chang2025_064,intervention_type,None/Baseline,Corpus Filtering
+Chang2025_065,intervention_type,None/Baseline,Corpus Filtering
+Chang2025_066,intervention_type,None/Baseline,Corpus Filtering
+Chang2025_067,intervention_type,None/Baseline,Corpus Filtering
+Chang2025_068,intervention_type,None/Baseline,Corpus Filtering
+Chang2025_069,intervention_type,None/Baseline,Corpus Filtering
+Chang2025_070,intervention_type,None/Baseline,Corpus Filtering
+Chang2025_071,intervention_type,None/Baseline,Corpus Filtering
+Chang2025_072,intervention_type,None/Baseline,Corpus Filtering
+Chang2025_073,intervention_type,None/Baseline,Corpus Filtering
+Chang2025_074,intervention_type,None/Baseline,Corpus Filtering
+Chang2025_075,intervention_type,None/Baseline,Corpus Filtering
+Chang2025_076,intervention_type,None/Baseline,Corpus Filtering
+Howitt2024_007,construction_family,Topicalization,Topicalization (With Intro)
+Howitt2024_008,construction_family,Topicalization,Topicalization (With Intro)
+Howitt2024_009,construction_family,Topicalization,Topicalization (Without Intro)
+Howitt2024_010,construction_family,Topicalization,Topicalization (Without Intro)
+Howitt2024_017,construction_family,Topicalization,Topicalization (With Intro)
+Howitt2024_018,construction_family,Topicalization,Topicalization (Without Intro)
+Howitt2024_019,construction_family,Topicalization,Topicalization (With Intro)
+Howitt2024_020,construction_family,Topicalization,Topicalization (With Intro)
+Howitt2024_021,construction_family,Topicalization,Topicalization (Without Intro)
+Howitt2024_022,construction_family,Topicalization,Topicalization (Without Intro)
+Chang2025_023,uge_coef,-0.077,0.077
+Chang2025_030,uge_coef,-0.073,0.073
+Chang2025_041,uge_coef,-0.067,0.067
+Chang2025_047,p_value,<.05,fge: <.05; island: n.s.
+Chang2025_049,p_value,<.05,fge: <.05; uge: <.05; island: n.s.
+Chang2025_050,p_value,<.05,fge: <.05; island: n.s.
+Chang2025_066,p_value,n.s.,fge: <.05; island: n.s.
+Chang2025_067,p_value,n.s.,fge: <.05; island: n.s.
+Chang2025_073,p_value,n.s.,fge: <.05; uge: <.05; island: n.s.
+Chang2025_074,p_value,n.s.,uge: <.05; island: n.s.
+Chang2025_075,p_value,n.s.,fge: <.05; island: n.s.
+Chang2025_076,p_value,n.s.,fge: <.05; island: n.s.
+Chang2025_023,evidence_quote,"double_gaps global GPT-2-100M: [gap = 0] = 0.245***, [gap = 1] = -0.077 (p = 0.134), [gap = 2] = -0.078 (p = 0.102); illicit double gaps n.s. (p = 0.817).","double_gaps global GPT-2-100M: [gap = 0] = 0.245***, [gap = 1] = 0.077 (p = 0.134), [gap = 2] = -0.078 (p = 0.102); illicit double gaps n.s. (p = 0.817)."
+Chang2025_030,evidence_quote,"gap_distance_pp local ConcreteGPT: [gap-] = 0.072 (p = 0.883), [gap+] = -0.073 (p = 0.902).","gap_distance_pp local ConcreteGPT: [gap-] = 0.072 (p = 0.883), [gap+] = 0.073 (p = 0.902)."
+Chang2025_034,evidence_quote,"wh_islands global ConcreteGPT: [gap-] = 0.043 (p = 0.267), [gap+] = -0.112*, islandhood (wh_comp) = -0.049 (p = 0.466); usual licensing behavior globally (p < 0.05) but ignores island constraints.","wh_islands global ConcreteGPT: [gap-] = 0.043 (p = 0.267), [gap+] = -0.112*, islandhood (wh_comp) = 0.049 (p = 0.466); usual licensing behavior globally (p < 0.05) but ignores island constraints."
+Chang2025_041,evidence_quote,"double_gaps global BabbleGPT: [gap = 0] = 0.439***, [gap = 1] = -0.067 (p = 0.279), [gap = 2] = -0.189**.","double_gaps global BabbleGPT: [gap = 0] = 0.439***, [gap = 1] = 0.067 (p = 0.279), [gap = 2] = -0.189**."

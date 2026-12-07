@@ -6,6 +6,7 @@ Usage:
     python src/audit_diff.py
 """
 
+from decimal import Decimal, InvalidOperation
 from pathlib import Path
 import pandas as pd
 
@@ -17,6 +18,23 @@ FILES = [
     ("Group_A_Factorial", "group_a_factorial.csv", "obs_id"),
     ("Group_B_MinimalPairs", "group_b_minimal_pairs.csv", "obs_id"),
 ]
+
+
+def normalize_cell(val: object) -> str:
+    """Normalize whitespace, numeric formatting (10.0 vs 10), and Excel booleans (TRUE vs True)."""
+    s = str(val).strip()
+    if not s:
+        return ""
+    if s.lower() in ("true", "false"):
+        return s.capitalize()
+    try:
+        d = Decimal(s)
+        if d.is_finite():
+            norm = format(d.normalize(), "f")
+            return "0" if norm == "-0" else norm
+    except InvalidOperation:
+        pass
+    return s
 
 
 def audit_pair(label: str, filename: str, key: str) -> None:
@@ -41,7 +59,9 @@ def audit_pair(label: str, filename: str, key: str) -> None:
     for col in compare_cols:
         if col == key:
             continue
-        mismatches = both[both[f"{col}_c1"].astype(str) != both[f"{col}_c2"].astype(str)]
+        c1_norm = both[f"{col}_c1"].map(normalize_cell)
+        c2_norm = both[f"{col}_c2"].map(normalize_cell)
+        mismatches = both[c1_norm != c2_norm]
         for _, row in mismatches.iterrows():
             diffs.append(
                 {
