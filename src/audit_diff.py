@@ -44,8 +44,8 @@ def audit_pair(label: str, filename: str, key: str) -> None:
         print(f"[SKIP] {label}: place human-audited copy at {c2_path}")
         return
 
-    df1 = pd.read_csv(c1_path).fillna("")
-    df2 = pd.read_csv(c2_path).fillna("")
+    df1 = pd.read_csv(c1_path, dtype=str, keep_default_na=False)
+    df2 = pd.read_csv(c2_path, dtype=str, keep_default_na=False)
 
     compare_cols = [c for c in df1.columns if c in df2.columns and not c.startswith("coder2_")]
     merged = df1.merge(df2, on=key, how="outer", suffixes=("_c1", "_c2"), indicator=True)
